@@ -1,0 +1,39 @@
+{
+  "name": "gphotos-list",
+  "version": "0.1.0",
+  "description": "List photo URLs from shared Google Photos albums, sorted by recently added",
+  "type": "module",
+  "bin": {
+    "gphotos-list": "./dist/cli.js"
+  },
+  "engines": {
+    "node": "~22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "fix": "prettier --write . && eslint --fix .",
+    "check": "tsc --noEmit && eslint .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "google-photos-album-image-url-fetch": "^3.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.13.0",
+    "@tsconfig/node22": "^22.0.2",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.36.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "eslint-plugin-sort-keys": "^2.3.5",
+    "globals": "^15.11.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "typescript-eslint": "^8.12.2",
+    "vitest": "^3.0.0"
+  },
+  "packageManager": "pnpm@10.15.1"
+}
