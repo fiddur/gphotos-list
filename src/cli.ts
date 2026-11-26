@@ -29,9 +29,14 @@ const run = async () => {
     strict: true,
   })
 
-  if (values.help || positionals.length === 0) {
+  if (values.help) {
     console.log(usage)
-    process.exit(positionals.length === 0 ? 1 : 0)
+    process.exit(0)
+  }
+
+  if (positionals.length === 0) {
+    console.error(usage)
+    process.exit(1)
   }
 
   const url = positionals[0]

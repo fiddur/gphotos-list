@@ -2,6 +2,7 @@
   "name": "gphotos-list",
   "version": "0.1.0",
   "description": "List photo URLs from shared Google Photos albums, sorted by recently added",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "gphotos-list": "./dist/cli.js"
@@ -35,5 +36,10 @@
     "typescript-eslint": "^8.12.2",
     "vitest": "^3.0.0"
   },
-  "packageManager": "pnpm@10.15.1"
+  "packageManager": "pnpm@10.15.1",
+  "pnpm": {
+    "overrides": {
+      "gaxios": "^7"
+    }
+  }
 }
